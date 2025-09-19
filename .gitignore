@@ -1,5 +1,10 @@
 .env
+.envrc
+
 .DS_Store
 .pythonlibs
 .upm
 .__pycache__
+__pycache__
+.idea
+s3_config.json
